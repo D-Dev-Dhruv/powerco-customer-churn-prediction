@@ -12,7 +12,7 @@ simulation. This is not work done for BCG.
 - About 9.7% of 14,606 customers churned.
 - **Price does not look like the main driver.** A Random Forest scores about the same without any price
   features (ROC-AUC 0.69) as with them (0.68). With only price features it scores 0.56, close to random
-  guessing (0.50).
+  guessing (0.50). Logistic regression shows the same pattern.
 - Margin, consumption and contract timing are more useful for predicting churn.
 - Newer customers leave more often: 13.5% churn after 3 years, compared with 7.1% after 6 years.
 
