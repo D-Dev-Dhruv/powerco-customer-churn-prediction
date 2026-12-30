@@ -1,0 +1,25 @@
+# System and Python files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.vscode/
+
+# Only keep the data files the notebooks read
+data/*
+!data/client_data.csv
+!data/price_data.csv
+!data/clean_data_after_eda.csv
+!data/data_for_predictions.csv
+!data/data_for_modeling.csv
+
+# Material provided by BCG X and Forage
+email/
+Task *.ipynb
+Executive Summary *
+
+# Slide built on the BCG template, needs updating before sharing
+Executive_Summary.*
+
+# Certificate (contains verification codes)
+BCG X DS Certificate.pdf
