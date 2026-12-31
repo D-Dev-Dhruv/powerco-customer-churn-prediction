@@ -1,4 +1,4 @@
-# PowerCo Customer Churn Analysis
+# PowerCo Customer Churn Prediction
 
 PowerCo is an energy company that sells gas and electricity to small and medium-sized businesses. It
 is losing customers and thinks price could be the reason. This project looks at which customers leave,
